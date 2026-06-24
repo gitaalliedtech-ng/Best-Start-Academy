@@ -2,12 +2,13 @@ import { useState } from "react";
 import Logo from "../assets/school_logo-Photoroom.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars, faClose, faSignIn } from "@fortawesome/free-solid-svg-icons";
+import { Link } from "react-router-dom";
 
 const Header = () => {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    element?.scrollIntoView({ behavior: "smooth" });
-  };
+  // const scrollToSection = (sectionId: string) => {
+  //   const element = document.getElementById(sectionId);
+  //   element?.scrollIntoView({ behavior: "smooth" });
+  // };
 
   const [navOpen, setNavOpen] = useState(false);
 
@@ -16,23 +17,24 @@ const Header = () => {
       {/* DESKTOP */}
       <header className=" flex items-center justify-between px-[5%] h-[15vh] text-sm shadow-md sm:hidden">
         <div className="flex items-center gap-2">
-          <img src={Logo} alt="School Logo" className=" w-[10%]" />
+          <img src={Logo} alt="School Logo" className=" w-[7%] md:w-[10%]" />
           <h1 className="font-display leading-4 uppercase font-bold text-primary">
             Best Start <br /> International Academy
           </h1>
         </div>
-        <nav className=" flex gap-8 text-darkText">
-          <button onClick={() => scrollToSection("home")}>Home</button>
-          <button onClick={() => scrollToSection("about")}>About</button>
-          <button onClick={() => scrollToSection("admission")}>
-            Admission
-          </button>
-          <button onClick={() => scrollToSection("gallery")}>Gallery</button>
-          <button onClick={() => scrollToSection("testimonials")}>
-            Testimonial
-          </button>
-          {/* <button onClick={() => scrollToSection("contact")}>Contact</button> */}
-          <a href="/" className=" bg-primary text-white rounded-lg p-3 px-5 text-nowrap text-xs flex items-center gap-1"><FontAwesomeIcon icon={faSignIn}/> SMS Portal</a>
+        <nav className=" flex items-center gap-8 text-darkText font-semibold">
+          <Link to={"/"}>Home</Link>
+          <Link to={"/about"}>About</Link>
+          <Link to={"/admission"}>Admission</Link>
+          <Link to={"/gallery"}>Gallery</Link>
+          <Link to={"/contact"}>Contact</Link>
+          <a
+            href="https://bss.gitaalliedtech.com"
+            target="blank"
+            className=" bg-primary text-white rounded-lg p-3 px-5 text-nowrap md:text-xs flex items-center gap-1"
+          >
+            <FontAwesomeIcon icon={faSignIn} /> SMS Portal
+          </a>
         </nav>
       </header>
 
@@ -56,63 +58,42 @@ const Header = () => {
             navOpen ? "flex" : "hidden"
           }`}
         >
-          <button
+          <Link to={"/"}
             onClick={() => {
-              scrollToSection("home");
               setNavOpen(false);
             }}
           >
             Home
-          </button>
-          <button
+          </Link>
+          <Link to={"/about"}
             onClick={() => {
-              scrollToSection("about");
               setNavOpen(false);
             }}
           >
             About
-          </button>
-          <button
+          </Link>
+          <Link to={"/admission"}
             onClick={() => {
-              scrollToSection("academics");
-              setNavOpen(false);
-            }}
-          >
-            Academics
-          </button>
-          <button
-            onClick={() => {
-              scrollToSection("admission");
               setNavOpen(false);
             }}
           >
             Admission
-          </button>
-          <button
+          </Link>
+          <Link to={"/gallery"}
             onClick={() => {
-              scrollToSection("gallery");
               setNavOpen(false);
             }}
           >
             Gallery
-          </button>
-          <button
+          </Link>
+          <Link to={"/contact"}
             onClick={() => {
-              scrollToSection("testimonials");
-              setNavOpen(false);
-            }}
-          >
-            Testimonial
-          </button>
-          {/* <button
-            onClick={() => {
-              scrollToSection("contact");
               setNavOpen(false);
             }}
           >
             Contact
-          </button> */}
-          <a href="/">SMS Portal</a>
+          </Link>
+          <a href="https://bss.gitaalliedtech.com" target="blank">SMS Portal</a>
         </nav>
       </header>
     </>

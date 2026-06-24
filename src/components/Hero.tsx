@@ -5,7 +5,7 @@ import { faArrowRight, faAward } from "@fortawesome/free-solid-svg-icons";
 const Hero = () => {
   return (
     <div
-      className="  h-[75vh] w-[90%] sm:w-full sm:rounded-none sm:my-0 m-auto rounded-3xl overflow-hidden my-6 bg-cover bg-center sm:min-h-screen"
+      className="  h-[80vh] w-[90%] sm:w-full sm:rounded-none sm:my-0 m-auto rounded-3xl overflow-hidden my-6 bg-cover bg-center sm:min-h-screen"
       style={{ backgroundImage: `url(${Background})` }}
       id="home"
     >

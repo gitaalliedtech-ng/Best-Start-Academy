@@ -9,7 +9,7 @@ const Title = ({
   pcolor
 }) => {
   return (
-    <div className=" flex flex-col items-center gap-2 pt-[4%] pb-[2%] sm:text-center sm:py-[7%]">
+    <div className=" flex flex-col items-center gap-2 py-[2%] sm:text-center sm:py-[7%]">
       <div
         className={`rounded-full p-2 px-4 bg-${Color} text-${Color} bg-opacity-30`}
       >

@@ -12,12 +12,13 @@ import {
   faLinkedinIn,
   faTwitter,
 } from "@fortawesome/free-brands-svg-icons";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
-  const scrollToSection = (sectionId: string) => {
-    const element = document.getElementById(sectionId);
-    element?.scrollIntoView({ behavior: "smooth" });
-  };
+  // const scrollToSection = (sectionId: string) => {
+  //   const element = document.getElementById(sectionId);
+  //   element?.scrollIntoView({ behavior: "smooth" });
+  // };
 
   const date = new Date();
   const year = date.getFullYear();
@@ -61,30 +62,26 @@ const Footer = () => {
           <h1 className=" uppercase text-textSecondary font-bold">
             Quick Links
           </h1>
-          <p
-            onClick={() => scrollToSection("home")}
+          <Link to={"/"}
             className=" cursor-pointer text-lightText hover:text-secondary"
           >
             Home
-          </p>
-          <p
-            onClick={() => scrollToSection("about")}
+          </Link>
+          <Link to={"/about"}
             className=" cursor-pointer text-lightText hover:text-secondary"
           >
             About Us
-          </p>
-          <p
-            onClick={() => scrollToSection("services")}
+          </Link>
+          <Link to={"/admission"}
             className=" cursor-pointer text-lightText hover:text-secondary"
           >
-            Services
-          </p>
-          <p
-            onClick={() => scrollToSection("contact")}
+            Admission
+          </Link>
+          <Link to={"/contact"}
             className=" cursor-pointer text-lightText hover:text-secondary"
           >
             Contact Us
-          </p>
+          </Link>
         </div>
 
         {/* CONTACT */}
@@ -117,7 +114,7 @@ const Footer = () => {
           <div className=" flex gap-2 items-center">
             <FontAwesomeIcon icon={faClock} className="text-secondary" />
             <p className=" text-lightText">
-              Mon-Fri: 8:00am to 4:00pm
+              Mon-Fri: 7:00am to 3:00pm
             </p>
           </div>
           

@@ -11,7 +11,7 @@ module.exports = {
         darkText: "#202a37",
         lightText: "#c6d3e2",
         lightBackground: "#202a37",
-        button: "#FB8C00",
+        buttonColor: "#FB8C00",
       },
       fontFamily: {
         display: ["Poppins"],

@@ -1,4 +1,4 @@
-import Title from "./Title";
+// import Title from "./Title";
 
 const Admission = () => {
   interface infoType {
@@ -30,8 +30,8 @@ const Admission = () => {
 ]
 
   return (
-    <div id="admission" className=" bg-primary">
-      <div data-aos="fade-up">
+    <div id="admission" className=" bg-primary h-screen md:h-auto md:py-[5rem] flex items-center justify-center">
+      {/* <div data-aos="fade-up">
         <Title
           Color={`secondary`}
           HeadingText1={"Admission"}
@@ -44,10 +44,10 @@ const Admission = () => {
           h2color={`secondary`}
           pcolor={`lightText`}
         />
-      </div>
+      </div> */}
 
-      <main className=" grid grid-cols-3 px-[5%] pb-[5%] gap-5 items-center text-white sm:grid-cols-1">
-        <div className=" col-span-1 sm:text-center sm:hidden" data-aos="fade-right">
+      <main className=" grid grid-cols-3 p-[5%] gap-5 items-center text-white sm:grid-cols-1">
+        <div className=" col-span-1 sm:text-center" data-aos="fade-right">
           <h1 className=" text-[40px] font-bold sm:text-3xl">Admission Process</h1>
           <p className=" text-lightText w-[90%] sm:w-full">We have made our admission process simple and transparent. Follow these steps to join Best start academy.</p>
         </div>

@@ -1,13 +1,12 @@
-import Header from "./components/Header";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Admission from "./components/Admission";
-import Gallery from "./components/Gallery";
-import Testimonial from "./components/Testimonial";
-import Footer from "./components/Footer";
+import Home from './pages/Home';
+import About from './pages/About';
+import Admission from './pages/Admission';
+import Gallery from './pages/Gallery';
+import Contact from './pages/Contact';
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { useEffect } from "react";
+import { BrowserRouter as Router, Routes, Route} from "react-router-dom";
 
 function App() {
   useEffect(() => {
@@ -19,15 +18,15 @@ function App() {
   }, []);
 
   return (
-    <div className="App overflow-x-hidden">
-      <Header/>
-      <Hero/>
-      <About />
-      <Admission />
-      <Gallery/>
-      <Testimonial/>
-      <Footer/>
-    </div>
+    <Router>
+      <Routes>
+        <Route path='/' element={<Home/>}/>
+        <Route path='/about' element={<About/>}/>
+        <Route path='/admission' element={<Admission/>}/>
+        <Route path='/gallery' element={<Gallery/>}/>
+        <Route path='/contact' element={<Contact/>}/>
+      </Routes>
+    </Router>
   );
 }
 

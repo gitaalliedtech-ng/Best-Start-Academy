@@ -1,4 +1,4 @@
-import { faBinoculars, faHandshake, faRocket } from "@fortawesome/free-solid-svg-icons";
+import { faBinoculars, faHandHoldingHeart, faRocket } from "@fortawesome/free-solid-svg-icons";
 import Title from "./Title";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 
@@ -30,17 +30,17 @@ const About = () => {
         "To raise confident, curious, and well-rounded learners equipped with the skills and values needed for lifelong success.",
     },
     {
-      icon: faHandshake,
+      icon: faHandHoldingHeart,
       img_name: "vision icons",
-      title: "Our Learning Approach",
-      color: "primary",
+      title: "Our Core Values",
+      color: "neutral",
       description:
-        "We adopt a play-based and structured learning system, ensuring children enjoy learning while building strong academic foundations.",
+        "Integrity, Respect, Excellence, Empathy, and Responsibility.",
     },
   ];
 
   return (
-    <div className=" pb-[7%] overflow-x-hidden" id="about">
+    <div className=" overflow-x-hidden h-screen md:h-auto md:py-[5rem] flex flex-col items-center justify-center" id="about">
       <div data-aos="fade-up">
         <Title
           Color={`primary`}
@@ -66,8 +66,8 @@ const About = () => {
             data-aos={index % 2 === 0 ? "fade-left" : "fade-right"}
             data-aos-delay={index * 200}
           >
-            <div className=" bg-white rounded-xl mb-1 p-8 h-full space-y-2">
-              <div className= {`w-[3rem] h-[3rem] rounded-full flex justify-center items-center bg-${info.color} bg-opacity-25 p-[15px] shadow-sm`}>
+            <div className=" bg-white rounded-xl mb-1 p-8 h-full space-y-5">
+              <div className= {`w-[3rem] h-[3rem] rounded-lg flex justify-center items-center bg-${info.color} bg-opacity-10 p-[15px] shadow-sm`}>
                 <FontAwesomeIcon
                   icon={info.icon}
                   className= {`text-${info.color}`}

@@ -148,8 +148,6 @@ const Testimonial = () => {
             <div
               key={`desktop-${realIndex}`}
               className="testimonial w-[48%] bg-background shadow-md p-5 rounded-lg h-[15rem] flex flex-col justify-center gap-5"
-              data-aos="fade-up"
-              data-aos-delay={mapIndex * 150}
             >
               <FontAwesomeIcon
                 icon={faQuoteRight}
@@ -180,7 +178,6 @@ const Testimonial = () => {
           <div
             key={`mobile-${showIndexMobile}`}
             className="testimonial w-[48%] bg-background shadow-md p-5 rounded-lg flex flex-col justify-center gap-5 sm:w-full"
-            data-aos="fade-up"
           >
             <FontAwesomeIcon
               icon={faQuoteRight}
